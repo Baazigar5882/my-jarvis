@@ -1,0 +1,36 @@
+export const AVAILABLE_THEMES = [
+  {
+    id: "metallic",
+    name: "Subtle Metallic",
+    badge: "SLATE CORE",
+    description: "Dark titanium obsidian with brushed metal borders and tactical slate gradients.",
+    labels: {
+      newChat: "New Sequence",
+      coreWorkspace: "Core Workspace",
+      nexusWorkspace: "Neural Pipeline",
+      synapseCascade: "Quantum Node",
+      recentHeader: "Session Logs",
+      mainHeader: "Active Session",
+      inputPlaceholder: "Execute command or query...",
+      sendButton: "Transmit",
+      userLabel: "Operator",
+    },
+  },
+  {
+    id: "classic",
+    name: "Classic Default",
+    badge: "ELECTRIC CYAN",
+    description: "Original vibrant cyber interface with neon cyan accents and indigo user bubbles.",
+    labels: {
+      newChat: "New Chat",
+      coreWorkspace: "Master AI",
+      nexusWorkspace: "Nexus Workspace",
+      synapseCascade: "Synapse Cascade",
+      recentHeader: "New Timeline",
+      mainHeader: "Master AI",
+      inputPlaceholder: "Message Master AI...",
+      sendButton: "Send",
+      userLabel: "Local User",
+    },
+  },
+];
